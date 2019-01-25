@@ -4,7 +4,8 @@ The files in the Software repository is a Processing sketch.
 Windows 
 1. Download Processing. https://processing.org/download/
 2. Install G4P Library. Select from the menu Sketch->Import Library...->Add Library. Type into the Filter edit box "G4P". Select the library from Peter Lager and hit install.
-3. Install the modified video library by downloading it from < link >
+3. Install the modified video library by downloading it from < link >. Extract the zip file and place the files in the folder "C:\Users\<username>\Documents\Processing". This folder is created after you run Processing. Restart Processing to activate the driver. 
+4. When you connect the DAQ with the correct firmware and with the correct modifications on the DAQ you have to install the cypress Serial to USB converter. In the device manager a USB device with the name NINscope will appear in the tree at "other devices". Right click NINScope and select "Update Driver Software...". Select " Browse my computer for driver software" in the next window. Then select "Let me pick from a......". Select "Show All Devices" and click on the "Next" button. Click on "Have Disk..". Browse to your folder with files you just downloaded. Select the "CypressSerial.inf" file and select the "USB to UART Adapter". Click Next. Click Yes to install 
 
 
 Linux
