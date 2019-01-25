@@ -17,5 +17,5 @@ Processing
 
     And give it permission to use it:
 
-    _sudo chown andres /dev/ttyUSB0_ 
+    _sudo chown <username> /dev/ttyUSB0_ 
 
