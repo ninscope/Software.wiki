@@ -12,7 +12,10 @@ Processing
 2. Install G4P Library. Select from the menu Sketch->Import Library...->Add Library. Type into the Filter edit box "G4P". Select the library from Peter Lager and hit install.
 3. Install the modified video library by downloading it from < link >. Extract the zip file and place the files in the folder "/<username>/home/sketchbook/libraries". This folder is created after you run Processing. Restart Processing to activate the library.
 4. Enter the following in a shell to load the module for the serial to USB convertor:
-_ sudo modprobe usbserial vendor=0x04b4 product=0xf139 _
-And give it permission to use it:
-_ sudo chown andres /dev/ttyUSB0_ 
+
+    _sudo modprobe usbserial vendor=0x04b4 product=0xf139_
+
+    And give it permission to use it:
+
+    _sudo chown andres /dev/ttyUSB0_ 
 
