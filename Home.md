@@ -10,9 +10,9 @@ Please use the following instructions to install on Windows, Linux and MacOSX.
 
 _sudo modprobe usbserial vendor=0x04b4 product=0xf139_
 - Run the following command to give processing permission to connect to the serial port. 
-( <<'user'>> = your linux username)
+( <'user'> = your linux username)
 
-_sudo chown <<user>> /dev/ttyUSB0_
+_sudo chown <'user'> /dev/ttyUSB0_
 
 
 # Mac
