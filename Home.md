@@ -5,11 +5,12 @@ Please use the following instructions to install on Windows, Linux and MacOSX.
 - Download Processing from the website https://processing.org/download/.
 - Install the G4P library.( Processing Menu: Sketch > Import Library... > Add Library...)
 - Download the video library for NINscope https://scope.nin.knaw.nl/video.zip.
-- Extract this to the processing library folder. (Location: /home/\<username\>/sketchbook/libraries)
-- Run the following command to load the driver for the serial port
+- Extract this to the processing libraries folder. (Location: /home/\<username\>/sketchbook/libraries)
+- Run the following command to load the driver for the serial port:
 
 _sudo modprobe usbserial vendor=0x04b4 product=0xf139_
-- Run the following command to give processing permission to connect to the serial port. 
+
+- Run the following command to grant processing permission to connect to the serial port. 
 ( \<username\> = your linux username)
 
 _sudo chown \<username\> /dev/ttyUSB0_
@@ -23,8 +24,8 @@ Note that cameras have to be selected from a numbered list instead of by name as
 - Extract this to the Processing library folder. This folder will be generated after running Processing once.
  ( Location: /Users/\<username>\/Documents/Processing/libraries )
 - Restart Processing.
-- Install the G4P library. ( Menu: Sketch->Import Library... -> Add Library...)
-- Copy the NINscope folder from the github and start the NINscope sketch inside the folder.
+- Install the G4P library. (Processing Menu: Sketch > Import Library... > Add Library...)
+- Copy the NINscope folder from Github and start the NINscope sketch inside the folder.
 
 # Windows
 - Download Processing from the website https://processing.org/download/.
