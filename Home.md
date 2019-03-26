@@ -15,3 +15,9 @@ The files in the Software repository is a Processing sketch.
 [Linux]
 - Download Processing from the website https://processing.org/download/.
 - Install the G4P library.
+-
+
+[Mac]
+- Download Processing from the website https://processing.org/download/.
+- Install the G4P library.
+-
