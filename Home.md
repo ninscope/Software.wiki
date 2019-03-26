@@ -3,7 +3,7 @@ Please use the following instructions to install on Windows, Linux and MacOSX.
 
 # Linux
 - Download Processing from the website https://processing.org/download/.
-- Install the G4P library.( Menu: Sketch->Import Library... -> Add Library...)
+- Install the G4P library.( Processing Menu: Sketch > Import Library... > Add Library...)
 - Download the video library for NINscope https://scope.nin.knaw.nl/video.zip.
 - Extract this to the processing library folder. (Location: /home/<user>/sketchbook/libraries)
 - Run the following command to load the driver for the serial port
@@ -21,7 +21,7 @@ Note that cameras have to be selected from a numbered list instead of by name as
 - Download Processing from the website https://processing.org/download/.
 - Download the video library for NINscope https://scope.nin.knaw.nl/video.zip.
 - Extract this to the Processing library folder. This folder will be generated after running Processing once.
- ( Location: Mac-Users-<User>-Documents-Processing-libraries )
+ ( Location: /Users/\<username\/Documents/Processing/libraries )
 - Restart Processing.
 - Install the G4P library. ( Menu: Sketch->Import Library... -> Add Library...)
 - Copy the NINscope folder from the github and start the NINscope sketch inside the folder.
