@@ -3,7 +3,7 @@ Please use the following instructions to install on Windows, Linux and MacOSX.
 
 # Linux
 - Download Processing from the website https://processing.org/download/.
-- Install the G4P library.( Processing Menu: Sketch > Import Library... > Add Library...)
+- Install the G4P library. (Processing Menu: Sketch > Import Library... > Add Library...)
 - Download the video library for NINscope https://scope.nin.knaw.nl/video.zip.
 - Extract this to the processing libraries folder. (Location: /home/\<username\>/sketchbook/libraries)
 - Run the following command to load the driver for the serial port:
@@ -32,20 +32,20 @@ Note that cameras have to be selected from a numbered list instead of by name as
 - Download the video library for NINscope https://scope.nin.knaw.nl/video.zip.
 - Extract this to the Processing library folder. This folder will be generated after running Processing once.
 - Restart Processing.
-- Install the G4P library. ( Menu: Sketch->Import Library... -> Add Library...)
-- Copy the NINscope folder from the github and start the NINscope sketch inside the folder.
-- Download de serial port drivers from the github https://github.com/ninscope/Software/blob/master/WinDriver.zip .
+- Install the G4P library. (Processing Menu: Sketch > Import Library... > Add Library...)
+- Copy the NINscope folder from Github and start the NINscope sketch inside the folder.
+- Download de serial port drivers from Github https://github.com/ninscope/Software/blob/master/WinDriver.zip .
 - Connect the DAQ with your computer.
-- In the device manager a USB device with the name NINscope will appear in the tree at "other devices". 
-- Right click NINScope and select "Update Driver Software...". 
+- In the device manager a USB device with the name NINscope will appear in the tree under "Other devices". 
+- Right click NINscope and select "Update Driver Software...". 
 - Select " Browse my computer for driver software" in the next window.
 - Then select "Let me pick from a......". 
 - Select "Show All Devices" and click on the "Next" button. 
-- Click on "Have Disk..". Browse to your folder with files you just downloaded. 
-- Select the "CypressSerial.inf" file and select the "USB to UART Adapter". Click Next.
-- Click Yes to install even windows is not recommending it. 
-- A second Device will appear in the tree at "Other devices" with the name "Virtual Serial Port Device 00". 
-- Install the driver the same but don't select "USB to UART Adapter" but "USB Serial Port". 
-- A new device will appear at "Ports" with the name "USB Serial Port (COM##). 
+- Click on "Have Disk..". Browse to your folder with the files you just downloaded. 
+- Select the "CypressSerial.inf" file and select "USB to UART Adapter". Click Next.
+- Click Yes to install even if Windows is not recommending it. 
+- A second Device will appear in the tree under "Other devices" named "Virtual Serial Port Device 00". 
+- This time install the driver the same but don't select "USB to UART Adapter" but "USB Serial Port". 
+- A new device will appear under "Ports" with the name "USB Serial Port (COM##). 
 - Remember the number ## because you have to select this number in the drop down menu in the application.
 
