@@ -18,6 +18,8 @@ The files in the Software repository is a Processing sketch.
 -
 
 [Mac]
+
+Note that cameras (including internal webcams have to be selected from a numbered list instead of by name as in Linux or under Windows)
 - Download Processing from the website https://processing.org/download/.
 - Install the G4P library.
 -
