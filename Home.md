@@ -5,7 +5,7 @@
 [Software](https://github.com/ninscope/Software/wiki)
 
 The files in the Software repository is a Processing sketch.
-Please use the following instructions to install on Windows, Linux and MacOSX.
+Please use the following instructions to install on [Windows](https://github.com/ninscope/Software/wiki#windows), [Linux](https://github.com/ninscope/Software/wiki#linux) and [Mac](https://github.com/ninscope/Software/wiki#mac).
 
 # Linux
 - Download Processing from the website https://processing.org/download/.
