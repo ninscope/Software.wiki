@@ -8,8 +8,20 @@ Please use the following instructions to install on Windows, Linux and MacOSX.
 - Restart Processing.
 - Install the G4P library. ( Menu: Sketch->Import Library... -> Add Library...)
 - Copy the NINscope folder from the github and start the NINscope sketch inside the folder.
-- Download de serial port drivers from the github
+- Download de serial port drivers from the github https://github.com/ninscope/Software/blob/master/WinDriver.zip .
 - Connect the DAQ with your computer.
+- In the device manager a USB device with the name NINscope will appear in the tree at "other devices". 
+- Right click NINScope and select "Update Driver Software...". 
+- Select " Browse my computer for driver software" in the next window.
+- Then select "Let me pick from a......". 
+- Select "Show All Devices" and click on the "Next" button. 
+- Click on "Have Disk..". Browse to your folder with files you just downloaded. 
+- Select the "CypressSerial.inf" file and select the "USB to UART Adapter". Click Next.
+- Click Yes to install even windows is not recommending it. 
+- A second Device will appear in the tree at "Other devices" with the name "Virtual Serial Port Device 00". 
+- Install the driver the same but don't select "USB to UART Adapter" but "USB Serial Port". 
+- A new device will appear at "Ports" with the name "USB Serial Port (COM##). 
+- Remember the number ## because you have to select this number in the drop down menu in the application.
 
 # Linux
 - Download Processing from the website https://processing.org/download/.
