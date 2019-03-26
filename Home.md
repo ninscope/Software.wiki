@@ -1,7 +1,5 @@
 [Hardware](https://github.com/ninscope/Hardware/wiki)
-
 [Firmware](https://github.com/ninscope/Firmware/wiki)
-
 [Software](https://github.com/ninscope/Software/wiki)
 
 The files in the Software repository is a Processing sketch.
@@ -55,3 +53,5 @@ Note that cameras have to be selected from a numbered list instead of by name as
 - A new device will appear under "Ports" with the name "USB Serial Port (COM##). 
 - Remember the number ## because you have to select it in the drop down menu of the application.
 
+
+***
