@@ -5,7 +5,7 @@ Please use the following instructions to install on Windows, Linux and MacOSX.
 - Download Processing from the website https://processing.org/download/.
 - Install the G4P library.( Menu: Sketch->Import Library... -> Add Library...)
 - Download the video library for NINscope https://scope.nin.knaw.nl/video.zip.
-- Extract this to the processing library folder.(Location: /home/<user>/sketchbook/libraries)
+- Extract this to the processing library folder. (Location: /home/<user>/sketchbook/libraries)
 - Run the following command to load the driver for the serial port
 
 _sudo modprobe usbserial vendor=0x04b4 product=0xf139_
