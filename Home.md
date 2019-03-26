@@ -47,5 +47,5 @@ Note that cameras have to be selected from a numbered list instead of by name as
 - A second Device will appear in the tree under "Other devices" named "Virtual Serial Port Device 00". 
 - This time install the driver the same but don't select "USB to UART Adapter" but "USB Serial Port". 
 - A new device will appear under "Ports" with the name "USB Serial Port (COM##). 
-- Remember the number ## because you have to select this number in the drop down menu in the application.
+- Remember the number ## because you have to select it in the drop down menu of the application.
 
