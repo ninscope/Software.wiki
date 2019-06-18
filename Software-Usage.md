@@ -6,7 +6,7 @@ The software is written in the Processing language and you can open and run a Pr
 
 ### Turn on / off the accelerometer and display x,y,z channels
 
-The accelerometer is turn on or off in software and the x,y,z channels are updated 'realtime', which is a useful feature to follow ongoing animal behavior.
+The accelerometer is turned on or off in software and the x,y,z channels are displayed 'realtime' in the GUI, which is a useful feature to follow ongoing animal behavior.
 
 [![NINscope control software panning](https://img.youtube.com/vi/TPmDy2z_TzU/0.jpg)](https://www.youtube.com/watch?v=TPmDy2z_TzU)
 
