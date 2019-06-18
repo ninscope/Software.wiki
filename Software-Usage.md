@@ -16,3 +16,9 @@ The accelerometer is turn on or off in software and the x,y,z channels are updat
 In the main control panel of NINscope acquisition software one can choose to display the connected miniscope in an expanded window. Once this window opens a cursor in a box at the bottom center of the window can be moved around to shift the field-of-view. This feature is useful if one wants to move away from blood vessels or shift the field to a region with more activity. There is also a check box to display a 'real-time' histogram of pixel intensity values.
 
 [![NINscope control software panning](https://img.youtube.com/vi/5jVQCcMj_a8/0.jpg)](https://www.youtube.com/watch?v=5jVQCcMj_a8)
+
+### Settings panel
+
+The settings panel is used to set the optogenetic stimulus parameters, let the NINscope wait for an active high trigger to record a set number of frames, or have NINscope collect a predefined number of frames without waiting for a trigger. 
+
+[![NINscope control software panning](https://img.youtube.com/vi/tKePWgOxTAk/0.jpg)](https://www.youtube.com/watch?v= tKePWgOxTAk)
