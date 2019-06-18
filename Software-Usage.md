@@ -4,6 +4,11 @@ The software is written in the Processing language and you can open and run a Pr
 
 [![NINscope control software panning](https://img.youtube.com/vi/Q2-njqD600E/0.jpg)](https://www.youtube.com/watch?v=Q2-njqD600E)
 
+### Turn on / off the accelerometer and display x,y,z channels
+
+[![NINscope control software panning](https://img.youtube.com/vi/TPmDy2z_TzU/0.jpg)](https://www.youtube.com/watch?v=TPmDy2z_TzU)
+
+
 ### Expand NINscope acquisition window, translate field-of-view and view pixel histogram
 
 In the main control panel of NINscope acquisition software one can choose to display the connected miniscope in an expanded window. Once this window opens a cursor in a box at the bottom center of the window can be moved around to shift the field-of-view. This feature is useful if one wants to move away from blood vessels or shift the field to a region with more activity. There is also a check box to display a 'real-time' histogram of pixel intensity values.
