@@ -5,6 +5,8 @@
 The files in the Software repository is a Processing sketch.
 Please use the following instructions to install on [Windows](https://github.com/ninscope/Software/wiki#windows), [Linux](https://github.com/ninscope/Software/wiki#linux) and [Mac](https://github.com/ninscope/Software/wiki#mac).
 
+To learn more about how to use the software go to the [Software usage](https://github.com/ninscope/Software/wiki) page.
+
 # Linux
 - Download Processing from the website https://processing.org/download/.
 - Install the G4P library. (Processing Menu: Sketch > Import Library... > Add Library...)
