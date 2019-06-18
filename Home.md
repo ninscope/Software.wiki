@@ -7,6 +7,8 @@ Please use the following instructions to install on [Windows](https://github.com
 
 To learn more about how to use the software go to the [Software usage](https://github.com/ninscope/Software/wiki/Software-Usage) page.
 
+To learn more about how data is logged go to the [Data collection](https://github.com/ninscope/Software/wiki/Data-collection) page.
+
 # Linux
 - Download Processing from the website https://processing.org/download/.
 - Install the G4P library. (Processing Menu: Sketch > Import Library... > Add Library...)
