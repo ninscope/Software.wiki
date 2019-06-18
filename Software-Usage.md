@@ -1,11 +1,11 @@
-### Translate field-of-view
+### Start software and connect a NINscope
 
-In the main control panel of NINscope acquisition software one can choose to display the connected miniscope in an expanded window. Once this window opens a cursor in a box at the bottom center of the window can be moved around to shift the field-of-view. This feature is useful if one wants to move away from blood vessels or shift the field to a region with more activity. 
+The software is written in the Processing language and you can open and run a Processing "sketch" to operate NINscope after you have followed the instruction for software installation. You can also compile the sketch in Processing to create a standalone executable. The video below shows the opening of the sketch, a connection being made with a connected miniscope and the camera controls that can be set.
 
-[![NINscope control software panning](https://img.youtube.com/vi/uhiytuvXM6w/0.jpg)](https://www.youtube.com/watch?v=uhiytuvXM6w)
+[![NINscope control software panning](https://img.youtube.com/vi/Q2-njqD600E/0.jpg)](https://www.youtube.com/watch?v=Q2-njqD600E)
 
-### Histogram function in expanded view
+### Expand NINscope acquisition window, translate field-of-view and view pixel histogram
 
-In the main control panel of NINscope acquisition software one can choose to display the connected miniscope in an expanded window. Once this window opens a checkbox appears to display a 'real-time' histogram of pixel intensities.
+In the main control panel of NINscope acquisition software one can choose to display the connected miniscope in an expanded window. Once this window opens a cursor in a box at the bottom center of the window can be moved around to shift the field-of-view. This feature is useful if one wants to move away from blood vessels or shift the field to a region with more activity. There is also a check box to display a 'real-time' histogram of pixel intensity values.
 
-[![NINscope control software histogram](https://img.youtube.com/vi/EjDvpsgg2_k/0.jpg)](https://www.youtube.com/watch?v=EjDvpsgg2_k)
+[![NINscope control software panning](https://img.youtube.com/vi/5jVQCcMj_a8/0.jpg)](https://www.youtube.com/watch?v=5jVQCcMj_a8)
