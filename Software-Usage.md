@@ -21,4 +21,4 @@ In the main control panel of NINscope acquisition software one can choose to dis
 
 The settings panel is used to set the optogenetic stimulus parameters, let the NINscope wait for an active high trigger to record a set number of frames, or have NINscope collect a predefined number of frames without waiting for a trigger. 
 
-[![NINscope control software panning](https://img.youtube.com/vi/tKePWgOxTAk/0.jpg)](https://www.youtube.com/watch?v= tKePWgOxTAk)
+[![NINscope control software panning](https://img.youtube.com/vi/tKePWgOxTAk/0.jpg)](https://www.youtube.com/watch?v=tKePWgOxTAk)
