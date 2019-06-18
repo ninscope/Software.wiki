@@ -1,12 +1,12 @@
 ### Start software and connect a NINscope
 
-The software is written in the Processing language and you can open and run a Processing "sketch" to operate NINscope after you have followed the instruction for software installation. You can also compile the sketch in Processing to create a standalone executable. The video below shows the opening of the sketch, a connection being made with a connected miniscope and the camera controls that can be set.
+The software is written in the Processing language and you can open and run a Processing "sketch" to operate NINscope after you have followed the instruction for software installation. You can also compile the sketch in Processing to create a standalone executable. The video below shows the opening of the sketch, a connection being made with a connected miniscope and the camera controls that can be set. 
 
 [![NINscope control software panning](https://img.youtube.com/vi/Q2-njqD600E/0.jpg)](https://www.youtube.com/watch?v=Q2-njqD600E)
 
 ### Turn on / off the accelerometer and display x,y,z channels
 
-The accelerometer is turned on or off in software and the x,y,z channels are displayed 'realtime' in the GUI, which is a useful feature to follow ongoing animal behavior.
+The accelerometer is turned on or off in software and the x,y,z channels are displayed 'realtime' in the GUI. The accelerometer data is logged to disk in a file named LogData.csv.
 
 [![NINscope control software panning](https://img.youtube.com/vi/TPmDy2z_TzU/0.jpg)](https://www.youtube.com/watch?v=TPmDy2z_TzU)
 
@@ -19,6 +19,6 @@ In the main control panel of NINscope acquisition software one can choose to dis
 
 ### Settings panel
 
-The settings panel is used to set the optogenetic stimulus parameters, let the NINscope wait for an active high trigger to record a set number of frames, or have NINscope collect a predefined number of frames without waiting for a trigger. 
+The settings panel is used to set the optogenetic stimulus parameters, let the NINscope wait for an active high trigger to record a set number of frames, or have NINscope collect a predefined number of frames without waiting for a trigger. If the trigger input is checked, NINscope will be waiting for an incoming 3.3V active high trigger that starts the acquisition (the manual acquisition button will disappear from the main GUI).
 
 [![NINscope control software panning](https://img.youtube.com/vi/tKePWgOxTAk/0.jpg)](https://www.youtube.com/watch?v=tKePWgOxTAk)
