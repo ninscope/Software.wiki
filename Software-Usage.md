@@ -22,3 +22,9 @@ In the main control panel of NINscope acquisition software one can choose to dis
 The settings panel is used to set the optogenetic stimulus parameters, let the NINscope wait for an active high trigger to record a set number of frames, or have NINscope collect a predefined number of frames without waiting for a trigger. If the trigger input is checked, NINscope will be waiting for an incoming 3.3V active high trigger that starts the acquisition (the manual acquisition button will disappear from the main GUI).
 
 [![NINscope control software panning](https://img.youtube.com/vi/tKePWgOxTAk/0.jpg)](https://www.youtube.com/watch?v=tKePWgOxTAk)
+
+### Detecting connect NINscopes
+
+In the main window there is a 'Detect' button. This button serves to determine which NINscope is connected to which serial port. Hitting the button will let the indicator/tracking LED on top of the NINscope blink a number of  times.
+
+[![NINscope control software panning](https://img.youtube.com/vi/l69TjeD-5yI/0.jpg)](https://www.youtube.com/watch?v=l69TjeD-5yI)
