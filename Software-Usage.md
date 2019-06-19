@@ -1,3 +1,7 @@
+[ [Hardware](https://github.com/ninscope/Hardware/wiki) ]
+[ [Firmware](https://github.com/ninscope/Firmware/wiki) ]
+[ [Software](https://github.com/ninscope/Software/wiki) ]
+
 ### Start software and connect a NINscope 
 
 The software is written in the Processing language and you can open and run a Processing "sketch" to operate NINscope after you have followed the instruction for software installation. You can also compile the sketch in Processing to create a standalone executable. The video below shows the opening of the sketch, a connection being made with a connected miniscope and the camera controls that can be set. 
