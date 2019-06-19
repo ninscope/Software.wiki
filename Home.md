@@ -4,7 +4,7 @@
 
 The files in the Software repository is a Processing sketch.
 
-Please use the following instructions to install on [Windows](https://github.com/ninscope/Software/wiki#windows), [Linux](https://github.com/ninscope/Software/wiki#linux) and [Mac](https://github.com/ninscope/Software/wiki#mac).
+Please use the following instructions to install on [Windows](https://github.com/ninscope/Software/wiki/Installation#windows), [Linux](https://github.com/ninscope/Software/wiki/Installation#linux) and [Mac](https://github.com/ninscope/Software/wiki/Installation#mac).
 
 To learn more about how to use the software go to the [Software usage](https://github.com/ninscope/Software/wiki/Software-Usage) page.
 
