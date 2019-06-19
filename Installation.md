@@ -1,3 +1,7 @@
+[ [Hardware](https://github.com/ninscope/Hardware/wiki) ]
+[ [Firmware](https://github.com/ninscope/Firmware/wiki) ]
+[ [Software](https://github.com/ninscope/Software/wiki) ]
+
 Please use the following instructions to install on [Windows](https://github.com/ninscope/Software/wiki/Installation#windows), [Linux](https://github.com/ninscope/Software/wiki/Installation#linux) and [Mac](https://github.com/ninscope/Software/wiki/Installation#mac).
 
 For computer requirements check [here](https://github.com/ninscope/Hardware#computer-requirements).
