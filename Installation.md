@@ -1,4 +1,5 @@
 Please use the following instructions to install on [Windows](https://github.com/ninscope/Software/wiki/Installation#windows), [Linux](https://github.com/ninscope/Software/wiki/Installation#linux) and [Mac](https://github.com/ninscope/Software/wiki/Installation#mac).
+For computer requirements check [here](https://github.com/ninscope/Hardware#computer-requirements).
 
 # Linux
 - Download Processing from the website https://processing.org/download/.
