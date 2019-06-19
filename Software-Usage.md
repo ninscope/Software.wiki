@@ -31,6 +31,6 @@ In the main window there is a 'Detect' button. This button serves to determine w
 
 ### Example of NINscope use with 2 NINscopes, 1 webcam
 
-Below an example of a recording in which 2 NINscopes were mounted and the webcam was connected.
+Below an example of a recording in which 2 NINscopes were mounted, the accelerometer was switched on and the webcam connected.
 
 [![NINscope control software panning](https://img.youtube.com/vi/vYXVKK3ltAo/0.jpg)](https://www.youtube.com/watch?v=vYXVKK3ltAo)
