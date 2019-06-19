@@ -24,6 +24,7 @@ In the main control panel of NINscope acquisition software one can choose to dis
 ### Settings panel
 
 The settings panel is used to set the optogenetic stimulus parameters, let the NINscope wait for an active high trigger to record a set number of frames, or have NINscope collect a predefined number of frames without waiting for a trigger. If the trigger input is checked, NINscope will be waiting for an incoming 3.3V active high trigger that starts the acquisition (the manual acquisition button will disappear from the main GUI). Check the auto button for automatic stimulus. The stimulus will start after every recording with a delay set at "start delay". 
+
 :warning: Please check the maximum current of the LED before setting the current. Combinations of resistance of the cable , the current of the excitation LED and the current of the stimulus LED may result in a voltage drop on the image sensor and will give visible lines in recordings.
 
 [![NINscope control software panning](https://img.youtube.com/vi/tKePWgOxTAk/0.jpg)](https://www.youtube.com/watch?v=tKePWgOxTAk)
