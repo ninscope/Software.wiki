@@ -23,7 +23,7 @@ The settings panel is used to set the optogenetic stimulus parameters, let the N
 
 [![NINscope control software panning](https://img.youtube.com/vi/tKePWgOxTAk/0.jpg)](https://www.youtube.com/watch?v=tKePWgOxTAk)
 
-### Detecting connect NINscopes
+### Detecting connected NINscopes
 
 In the main window there is a 'Detect' button. This button serves to determine which NINscope is connected to which serial port. Hitting the button will let the indicator/tracking LED on top of the NINscope blink a number of  times. This is useful when two scopes are connected and one has to determine which scope is connected to which serial port.
 
