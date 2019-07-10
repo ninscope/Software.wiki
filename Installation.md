@@ -39,7 +39,7 @@ Note that cameras have to be selected from a numbered list instead of by name as
 - Restart Processing.
 - Install the G4P library. (Processing Menu: Sketch > Import Library... > Add Library...)
 - Clone or download the NINscope folder from Github and start the NINscope sketch inside the folder.
-- Download de serial port drivers from Github https://github.com/ninscope/Software/blob/master/WinDriver.zip .
+- Download the serial port drivers from Github https://github.com/ninscope/Software/blob/master/WinDriver.zip .
 - Connect the DAQ to your computer using the USB cable.
 -  :warning: *Windows 10 will install the drivers automatically. If you are using windows 7 follow the steps below.* 
 - In the device manager a USB device with the name NINscope will appear in the tree under "Other devices". 
