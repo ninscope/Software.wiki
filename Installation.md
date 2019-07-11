@@ -36,28 +36,34 @@ Note that cameras have to be selected from a numbered list instead of by name as
 7. Clone or download the NINscope folder from Github and start the NINScope.pde sketch inside the folder.
 
 # Windows
-1. Download Processing from the website https://processing.org/download/ and install.
-2. Download the video library for NINscope https://scope.nin.knaw.nl/video.zip.
-3. Extract this to the Processing library folder. Note that this folder will be generated in the Processing folder located in 'My Documents' the first time Processing is run.
-4. Restart Processing.
-5. Install the G4P library. (Processing Menu: Sketch > Import Library... > Add Library...)
-6. Clone or download the NINscope folder from Github and start the NINScope.pde sketch inside the folder.
-7. :warning: *Windows 10 will install the drivers automatically after connecting the DAQ to your computer using a USB cable. Check in the Device Manager to see what COM port ## corresponds to NINscope. If you are using Windows 7 follow the steps below.* 
-8. Download and extract the serial port drivers from Github https://github.com/ninscope/Software/blob/master/WinDriver.zip .
-9. Connect the DAQ to your computer using the USB cable.
-10. Open Windows Device Manager.
-11. A USB device with the name NINscope will appear in the tree under "Other devices". 
-12. Right click NINscope and select "Update Driver Software...". 
-13. Select "Browse my computer for driver software" in the next window.
-14. Then select "Let me pick from a......". 
-15. Select "Show All Devices" and click on the "Next" button. 
-16. Click on "Have Disk..". Browse to your folder with the files you just downloaded. 
-17. Select the "CypressSerial.inf" file and select "USB to UART Adapter". Click Next.
-18. Click Yes to install even if Windows is not recommending it. 
-19. A second Device will appear in the tree under "Other devices" named "Virtual Serial Port Device 00". 
-20. This time install the driver the same but don't select "USB to UART Adapter" but "USB Serial Port". 
-21. A new device will appear under "Ports" with the name "USB Serial Port (COM##). 
-22. Remember the number COM port ## because you have to select it in the drop down menu of the application.
+
+⚠️ For **Windows 7** follow all steps, for **Windows 10** begin at step 15
+1. Connect the DAQ to your computer using the USB cable.
+2. Open Windows Device Manager.
+3. A USB device with the name NINscope will appear in the tree under "Other devices". 
+4. Right click NINscope and select "Update Driver Software...". 
+5. Select "Browse my computer for driver software" in the next window.
+6. Then select "Let me pick from a......". 
+7. Select "Show All Devices" and click on the "Next" button. 
+8. Click on "Have Disk..". Browse to your folder with the files you just downloaded. 
+9. Select the "CypressSerial.inf" file and select "USB to UART Adapter". Click Next.
+10. Click Yes to install even if Windows is not recommending it. 
+11. A second Device will appear in the tree under "Other devices" named "Virtual Serial Port Device 00". 
+12. This time install the driver the same but don't select "USB to UART Adapter" but "USB Serial Port". 
+13. A new device will appear under "Ports" with the name "USB Serial Port (COM##). 
+14. Remember the number COM port ## because you have to select it in the drop down menu of the application.
+
+Once driver installation is complete on Windows 7 proceed with the following steps. If you use Windows 10 start below:
+
+15. Download Processing from the website https://processing.org/download/ and install.
+16. Download the video library for NINscope https://scope.nin.knaw.nl/video.zip.
+17. Extract this to the Processing library folder. Note that this folder will be generated in the Processing folder located in 'My Documents' the first time Processing is run.
+18. Restart Processing.
+19. Install the G4P library. (Processing Menu: Sketch > Import Library... > Add Library...)
+20. Clone or download the NINscope folder from Github and start the NINScope.pde sketch inside the folder.
+21. :warning: *Windows 10 will install the drivers automatically after connecting the DAQ to your computer using a USB cable. Check in the Device Manager to see what COM port ## corresponds to NINscope. If you are using Windows 7 follow the steps below.* 
+22. Download and extract the serial port drivers from Github https://github.com/ninscope/Software/blob/master/WinDriver.zip .
+
 
 
 ***
