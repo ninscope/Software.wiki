@@ -11,16 +11,17 @@ For computer requirements check [here](https://github.com/ninscope/Hardware#comp
 2. Install the G4P library. (Processing Menu: Sketch > Import Library... > Add Library...)
 3. Download the video library for NINscope https://scope.nin.knaw.nl/video.zip.
 4. Extract this to the processing libraries folder. (Location: /home/\<username\>/sketchbook/libraries)
-5. Run the following command to load the driver for the serial port:
+5. Connect the DAQ to your computer using the USB cable.
+6. Run the following command to load the driver for the serial port:
 
 _sudo modprobe usbserial vendor=0x04b4 product=0xf139_
 
-6. Run the following command to grant processing permission to connect to the serial port. 
+7. Run the following command to grant processing permission to connect to the serial port. 
 ( \<username\> = your linux username)
 
 _sudo chown \<username\> /dev/ttyUSB0_
 
-7. Clone or download the NINscope folder from Github and start the NINScope.pde sketch inside the folder.
+8. Clone or download the NINscope folder from Github and start the NINScope.pde sketch inside the folder.
 
 # Mac
 Note that cameras have to be selected from a numbered list instead of by name as in Linux or under Windows since all video devices (including internal webcams) are detected as an enumerated list.
@@ -31,7 +32,8 @@ Note that cameras have to be selected from a numbered list instead of by name as
  ( Location: /Users/\<username>\/Documents/Processing/libraries )
 4. Restart Processing.
 5. Install the G4P library. (Processing Menu: Sketch > Import Library... > Add Library...)
-6. Clone or download the NINscope folder from Github and start the NINScope.pde sketch inside the folder.
+6. Connect the DAQ to your computer using the USB cable.
+7. Clone or download the NINscope folder from Github and start the NINScope.pde sketch inside the folder.
 
 # Windows
 1. Download Processing from the website https://processing.org/download/ and install.
