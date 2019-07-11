@@ -31,7 +31,7 @@ Note that cameras have to be selected from a numbered list instead of by name as
  ( Location: /Users/\<username>\/Documents/Processing/libraries )
 4. Restart Processing.
 5. Install the G4P library. (Processing Menu: Sketch > Import Library... > Add Library...)
-6. Copy the NINscope folder from Github and start the NINscope sketch inside the folder.
+6. Clone or download the NINscope folder from Github and start the NINScope.pde sketch inside the folder.
 
 # Windows
 1. Download Processing from the website https://processing.org/download/ and install.
