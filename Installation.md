@@ -19,7 +19,7 @@ _sudo modprobe usbserial vendor=0x04b4 product=0xf139_
 ( \<username\> = your linux username)
 
 _sudo chown \<username\> /dev/ttyUSB0_
-
+7. Clone or download the NINscope folder from Github and start the NINScope.pde sketch inside the folder.
 
 # Mac
 Note that cameras have to be selected from a numbered list instead of by name as in Linux or under Windows since all video devices (including internal webcams) are detected as an enumerated list.
