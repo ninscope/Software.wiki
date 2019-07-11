@@ -60,7 +60,7 @@ Once driver installation is complete on Windows 7 proceed with the following ste
 17. Extract this to the Processing library folder. Note that this folder will be generated in the Processing folder located in 'My Documents' the first time Processing is run.
 18. Restart Processing.
 19. Install the G4P library. (Processing Menu: Sketch > Import Library... > Add Library...)
-20. Clone or download the NINscope folder from Github and start the NINScope.pde sketch inside the folder.
+20. Clone or download the NINscope folder from Github and start the NINScope.pde sketch inside the folder after connecting NINscope to the DAQ box and the DAQ box to your computer.
 21. :warning: *Windows 10 will install the drivers automatically after connecting the DAQ to your computer using a USB cable. Check in the Device Manager to see what COM port ## corresponds to NINscope. If you are using Windows 7 follow the steps below.* 
 22. Download and extract the serial port drivers from Github https://github.com/ninscope/Software/blob/master/WinDriver.zip .
 
