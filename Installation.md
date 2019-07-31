@@ -57,7 +57,7 @@ Note that cameras have to be selected from a numbered list instead of by name as
 
 ![](https://scope.nin.knaw.nl/wp-content/uploads/2019/07/ShowAll.png)
 
-8. Click on "Have Disk..". Browse to your folder with the files you just downloaded. 
+8. Click on "Have Disk..". Browse to the folder containing the driver files that you should download from Github https://github.com/ninscope/Software/blob/master/WinDriver.zip and extract to a local folder on your computer. 
 
 ![](https://scope.nin.knaw.nl/wp-content/uploads/2019/07/HaveDisk.png)
 
@@ -92,8 +92,8 @@ If you use **Windows 10** start below:
 18. Restart Processing.
 19. Install the G4P library. (Processing Menu: Sketch > Import Library... > Add Library...)
 20. Clone or download the NINscope folder from Github and start the NINScope.pde sketch inside the folder after connecting NINscope to the DAQ box and the DAQ box to your computer.
-21. :warning: *Windows 10 will install the drivers automatically after connecting the DAQ to your computer using a USB cable. Check in the Device Manager to see what COM port ## corresponds to NINscope. If you are using Windows 7 follow the steps below.* 
-22. Download and extract the serial port drivers from Github https://github.com/ninscope/Software/blob/master/WinDriver.zip .
+
+
 
 
 
