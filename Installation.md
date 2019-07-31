@@ -37,11 +37,14 @@ Note that cameras have to be selected from a numbered list instead of by name as
 
 # Windows
 
-⚠️ For **Windows 7** follow all steps, for **Windows 10** begin at step 15
+⚠️ For **Windows 7** follow all steps, for **Windows 10** start at step 15
 1. Connect the DAQ to your computer using the USB cable.
 2. Open Windows Device Manager.
 3. A USB device with the name NINscope will appear in the tree under "Other devices". 
 4. Right click NINscope and select "Update Driver Software...". 
+
+![](https://scope.nin.knaw.nl/wp-content/uploads/2019/07/UpdateDriverNINscope.png)
+
 5. Select "Browse my computer for driver software" in the next window.
 6. Then select "Let me pick from a......". 
 7. Select "Show All Devices" and click on the "Next" button. 
