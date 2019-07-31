@@ -53,7 +53,7 @@ Note that cameras have to be selected from a numbered list instead of by name as
 13. A new device will appear under "Ports" with the name "USB Serial Port (COM##). 
 14. Remember the number COM port ## because you have to select it in the drop down menu of the application.
 
-Once driver installation is complete on Windows 7 proceed with the following steps. If you use ** Windows 10 ** start below:
+Once driver installation is complete on Windows 7 proceed with the following steps. If you use **Windows 10** start below:
 
 15. Download Processing from the website https://processing.org/download/ and install.
 16. Download the video library for NINscope https://scope.nin.knaw.nl/video.zip.
