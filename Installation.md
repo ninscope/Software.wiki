@@ -46,14 +46,41 @@ Note that cameras have to be selected from a numbered list instead of by name as
 ![](https://scope.nin.knaw.nl/wp-content/uploads/2019/07/UpdateDriverNINscope.png)
 
 5. Select "Browse my computer for driver software" in the next window.
+
+![](https://scope.nin.knaw.nl/wp-content/uploads/2019/07/BrowseForDrivers.png)
+
 6. Then select "Let me pick from a......". 
+
+![](https://scope.nin.knaw.nl/wp-content/uploads/2019/07/LetmePick.png)
+
 7. Select "Show All Devices" and click on the "Next" button. 
+
+![](https://scope.nin.knaw.nl/wp-content/uploads/2019/07/ShowAll.png)
+
 8. Click on "Have Disk..". Browse to your folder with the files you just downloaded. 
+
+![](https://scope.nin.knaw.nl/wp-content/uploads/2019/07/HaveDisk.png)
+
 9. Select the "CypressSerial.inf" file and select "USB to UART Adapter". Click Next.
+
+![](https://scope.nin.knaw.nl/wp-content/uploads/2019/07/LocateFile.png)
+
 10. Click Yes to install even if Windows is not recommending it. 
+
+![](https://scope.nin.knaw.nl/wp-content/uploads/2019/07/NotRecommended.png)
+
 11. A second Device will appear in the tree under "Other devices" named "Virtual Serial Port Device 00". 
+
+![](https://scope.nin.knaw.nl/wp-content/uploads/2019/07/VirtualDevice00.png)
+
 12. This time install the driver the same but don't select "USB to UART Adapter" but "USB Serial Port". 
+
+![](https://scope.nin.knaw.nl/wp-content/uploads/2019/07/USB-Serial-Port.png)
+
 13. A new device will appear under "Ports" with the name "USB Serial Port (COM##). 
+
+![](https://scope.nin.knaw.nl/wp-content/uploads/2019/07/USBSerialPort.png)
+
 14. Remember the number COM port ## because you have to select it in the drop down menu of the application.
 
 Once driver installation is complete on Windows 7 proceed with the following steps. 
