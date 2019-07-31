@@ -57,7 +57,7 @@ Note that cameras have to be selected from a numbered list instead of by name as
 
 ![](https://scope.nin.knaw.nl/wp-content/uploads/2019/07/ShowAll.png)
 
-8. Click on "Have Disk..". Browse to the folder containing the driver files that you should download from Github https://github.com/ninscope/Software/blob/master/WinDriver.zip and extract to a local folder on your computer. 
+8. Click on "Have Disk..". Browse to the folder containing the driver files. You can download these here: https://github.com/ninscope/Software/blob/master/WinDriver.zip and extract them to a local folder.
 
 ![](https://scope.nin.knaw.nl/wp-content/uploads/2019/07/HaveDisk.png)
 
