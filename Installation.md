@@ -21,7 +21,7 @@ _sudo modprobe usbserial vendor=0x04b4 product=0xf139_
 
 _sudo chown \<username\> /dev/ttyUSB0_
 
-8. Clone or download the NINscope folder from Github and start the NINScope.pde sketch inside the folder.
+8. Clone or download the NINscope folder from Github (https://github.com/ninscope/Software) and start the NINScope.pde sketch inside the folder.
 
 # Mac
 Note that cameras have to be selected from a numbered list instead of by name as in Linux or under Windows since all video devices (including internal webcams) are detected as an enumerated list.
@@ -33,7 +33,7 @@ Note that cameras have to be selected from a numbered list instead of by name as
 4. Restart Processing.
 5. Install the G4P library. (Processing Menu: Sketch > Import Library... > Add Library...)
 6. Connect the DAQ to your computer using the USB cable.
-7. Clone or download the NINscope folder from Github and start the NINScope.pde sketch inside the folder.
+7. Clone or download the NINscope folder from Github (https://github.com/ninscope/Software) and start the NINScope.pde sketch inside the folder.
 
 # Windows
 
