@@ -91,7 +91,7 @@ If you use **Windows 10** start below:
 17. Extract this to the Processing library folder. Note that this folder will be generated in the Processing folder located in 'My Documents' the first time Processing is run.
 18. Restart Processing.
 19. Install the G4P library. (Processing Menu: Sketch > Import Library... > Add Library...)
-20. Clone or download the NINscope folder from Github and start the NINScope.pde sketch inside the folder after connecting NINscope to the DAQ box and the DAQ box to your computer.
+20. Clone or download the NINscope folder from Github (https://github.com/ninscope/Software) and start the NINScope.pde sketch inside the folder after connecting NINscope to the DAQ box and the DAQ box to your computer.
 
 
 
