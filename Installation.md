@@ -93,7 +93,7 @@ If you use **Windows 10** start below:
 19. Install the G4P library. (Processing Menu: Sketch > Import Library... > Add Library...)
 20. Clone or download the NINscope folder from Github (https://github.com/ninscope/Software) and start the NINScope.pde sketch inside the folder after connecting NINscope to the DAQ box and the DAQ box to your computer.
 
-** We recommend turning off Windows Real-Time protection in Windows 10 as it causes a slow loading of the GUI**
+** We recommend turning off Windows Real-Time protection in Windows 10 as it causes a slow loading of the GUI **
 
 
 
