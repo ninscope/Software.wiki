@@ -81,14 +81,14 @@ Note that cameras have to be selected from a numbered list instead of by name as
 
 ![](https://scope.nin.knaw.nl/wp-content/uploads/2019/07/USBSerialPort.png)
 
-14. Remember the number COM port ## because you have to select it in the drop down menu of the application.
+14. Remember the COM port # because you have to select it in the drop down menu of the application.
 
 Once driver installation is complete on Windows 7 proceed with the following steps. 
 If you use **Windows 10** start below:
 
 15. Download Processing from the website https://processing.org/download/ and install.
 16. Download the video library for NINscope https://scope.nin.knaw.nl/video.zip.
-17. Extract this to the Processing library folder. Note that this folder will be generated in the Processing folder located in 'My Documents' the first time Processing is run.
+17. Extract this to the Processing library folder. Note that a Video folder will be generated in the Processing folder located in 'My Documents' the first time Processing is run. *This folder needs to be overwritten with the downloaded Video library folder.*
 18. Restart Processing.
 19. Install the G4P library. (Processing Menu: Sketch > Import Library... > Add Library...)
 20. Clone or download the NINscope folder from Github (https://github.com/ninscope/Software) and start the NINScope.pde sketch inside the folder after connecting NINscope to the DAQ box and the DAQ box to your computer.
