@@ -5,9 +5,10 @@
 ## Installation
 
 <a href='#acquisition-software'>Acquisition software</a> - <a href='#data-logging'>Data logging</a><p>
-<a href='#Linux'>Linux</a> - <a href='#Mac'>Mac</a> - <a href='#Windows'>Windows</a>
 
 ### Linux
+<a href='#Mac'>Mac</a> - <a href='#Windows'>Windows</a>
+
 1. Download Processing from the website https://processing.org/download/.
 2. Install the G4P library. (Processing Menu: Sketch > Import Library... > Add Library...)
 3. Download the video library for NINscope https://scope.nin.knaw.nl/video.zip.
@@ -25,6 +26,8 @@ _sudo chown \<username\> /dev/ttyUSB0_
 8. Clone or download the NINscope folder from Github (https://github.com/ninscope/Software) and start the NINScope.pde sketch inside the folder.
 
 ### Mac
+<a href='#Linux'>Linux</a> - <a href='#Windows'>Windows</a>
+
 Note that cameras have to be selected from a numbered list instead of by name as in Linux or under Windows since all video devices (including internal webcams) are detected as an enumerated list.
 
 1. Download Processing from the website https://processing.org/download/.
@@ -37,6 +40,7 @@ Note that cameras have to be selected from a numbered list instead of by name as
 7. Clone or download the NINscope folder from Github (https://github.com/ninscope/Software) and start the NINScope.pde sketch inside the folder.
 
 ### Windows
+<a href='#Linux'>Linux</a> - <a href='#Mac'>Mac</a>
 
 ⚠️ For **Windows 7** follow all steps, for **Windows 10** start at step 15. 
 1. Connect the DAQ to your computer using the USB cable.
