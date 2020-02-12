@@ -1,6 +1,6 @@
  [Hardware](https://github.com/ninscope/Hardware/) -
- [Firmware](https://github.com/ninscope/Firmware/wiki/NINscope-firmware-wiki) -
-[Software](https://github.com/ninscope/Software/wiki/NINscope-Software-Wiki) 
+ [Firmware](https://github.com/ninscope/Firmware/wiki/NINscope-firmware) -
+[Software](https://github.com/ninscope/Software/wiki/NINscope-Software) 
 
 The files in the Software repository is a Processing sketch.
 
