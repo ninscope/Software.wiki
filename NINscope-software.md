@@ -2,10 +2,12 @@
  [Firmware](https://github.com/ninscope/Firmware/wiki/NINscope-firmware) -
 [Software](https://github.com/ninscope/Software/wiki/NINscope-Software) 
 
-Go to: <a href='#acquisition-software'>Acquisition software</a>.<p>
-Go to: <a href='#data-logging'>Data logging</a>.
+
 
 ## Installation
+
+<a href='#acquisition-software'>Acquisition software</a> - <a href='#data-logging'>Data logging</a>
+
 ### Linux
 1. Download Processing from the website https://processing.org/download/.
 2. Install the G4P library. (Processing Menu: Sketch > Import Library... > Add Library...)
