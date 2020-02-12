@@ -4,7 +4,8 @@
 
 ## Installation
 
-<a href='#acquisition-software'>Acquisition software</a> - <a href='#data-logging'>Data logging</a>
+<a href='#acquisition-software'>Acquisition software</a> - <a href='#data-logging'>Data logging</a><p>
+<a href='#Linux'>Linux</a> - <a href='#Mac'>Mac</a> - <a href='#Windows'>Windows</a>
 
 ### Linux
 1. Download Processing from the website https://processing.org/download/.
