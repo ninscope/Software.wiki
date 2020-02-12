@@ -1,7 +1,0 @@
- [Hardware](https://github.com/ninscope/Hardware/) -
- [Firmware](https://github.com/ninscope/Firmware/wiki/NINscope-firmware) -
-[Software](https://github.com/ninscope/Software/wiki/NINscope-Software) 
-
-### :floppy_disk: Data folder structure and data logs 
-
-When one starts data acquisition, a root folder is created with the current date. In this root folder, a subfolder is created for every subsequent acquisition. The name of the subfolder is Rec_hh_mm_ss (where hh: hours, mm: minutes, ss: seconds). Inside this subfolder, for each connected scope another subfolder is created (listed as Scope1, or Scope2, or webcam (Behavior)). The scope folder contains 8-bit grayscale numbered tiffs with minimal headers. The file LogData.csv is also stored and contains 6 columns (frame #, sample # collected from accelerometer, x acceleration, y acceleration, z acceleration, presence (1) or absence (0) of optogenetic stimulation). There is also a TimeStamp.csv file that contains 3 columns (name of device, frame #, timestamp (ms)). Finally, a notes files exists to which comments can be appended during acquisition. An additional file with settings can be saved from within the NINscope acquisition software to load previously used settings.
