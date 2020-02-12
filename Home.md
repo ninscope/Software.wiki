@@ -10,7 +10,7 @@ The files in the Software repository is a Processing sketch.
 
 Please use the following instructions to install on [Windows](https://github.com/ninscope/Software/wiki/Software-installation#windows), [Linux](https://github.com/ninscope/Software/wiki/Software-installation#linux) and [Mac](https://github.com/ninscope/Software/wiki/Software-installation#mac).
 
-To learn more about how to use the software go to the [Software usage](https://github.com/ninscope/Software/wiki/Software-Usage) page.
+To learn more about how to use the software go to the [Acquisition Software](https://github.com/ninscope/Software/wiki/Acquisition-Software) page.
 
-To learn more about how data is logged go to the [Data collection](https://github.com/ninscope/Software/wiki/Data-collection) page.
+To learn more about how data is logged go to the [Data logging](https://github.com/ninscope/Software/wiki/Data-logging) page.
 
