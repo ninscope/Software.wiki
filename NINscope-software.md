@@ -2,13 +2,6 @@
  [Firmware](https://github.com/ninscope/Firmware/wiki/NINscope-firmware) -
 [Software](https://github.com/ninscope/Software/wiki/NINscope-Software) 
 
-
-Please use the following instructions to install on [Windows](https://github.com/ninscope/Software/wiki/Software-installation#windows), [Linux](https://github.com/ninscope/Software/wiki/Software-installation#linux) and [Mac](https://github.com/ninscope/Software/wiki/Software-installation#mac).
-
-To learn more about how to use the software go to the [Acquisition Software](https://github.com/ninscope/Software/wiki/Acquisition-Software) page.
-
-To learn more about how data is logged go to the [Info about data logging](https://github.com/ninscope/Software/wiki/info-about-data-logging) page.
-
 ## Installation
 ### Linux
 1. Download Processing from the website https://processing.org/download/.
