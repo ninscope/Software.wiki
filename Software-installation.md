@@ -1,6 +1,6 @@
  [Hardware](https://github.com/ninscope/Hardware/) -
- [Firmware](https://github.com/ninscope/Firmware/wiki/NINscope-firmware-wiki) -
-[Software](https://github.com/ninscope/Software/wiki/NINscope-Software-Wiki) 
+ [Firmware](https://github.com/ninscope/Firmware/wiki/NINscope-firmware) -
+[Software](https://github.com/ninscope/Software/wiki/NINscope-Software) 
 
 Please use the following instructions to install on [Windows](https://github.com/ninscope/Software/wiki/Installation#windows), [Linux](https://github.com/ninscope/Software/wiki/Installation#linux) and [Mac](https://github.com/ninscope/Software/wiki/Installation#mac).
 
