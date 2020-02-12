@@ -1,4 +1,4 @@
-[ [Hardware](https://github.com/ninscope/Hardware/wiki) ]
+[ [Hardware](https://github.com/ninscope/Hardware/) ]
 [ [Firmware](https://github.com/ninscope/Firmware/wiki) ]
 [ [Software](https://github.com/ninscope/Software/wiki) ]
 
