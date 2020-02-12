@@ -2,6 +2,8 @@
  [Firmware](https://github.com/ninscope/Firmware/wiki/NINscope-firmware) -
 [Software](https://github.com/ninscope/Software/wiki/NINscope-Software) 
 
+Go to:  <a href='#acquisition-software'>Acquisition software</a>.
+Go to: <a href='#data-loggin'>Data logging</a>.<p>
 ## Installation
 ### Linux
 1. Download Processing from the website https://processing.org/download/.
