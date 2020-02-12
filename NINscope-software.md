@@ -9,6 +9,7 @@ To learn more about how to use the software go to the [Acquisition Software](htt
 
 To learn more about how data is logged go to the [Info about data logging](https://github.com/ninscope/Software/wiki/info-about-data-logging) page.
 
+# Acquisition Software
 
 ### Start software and connect a NINscope 
 
