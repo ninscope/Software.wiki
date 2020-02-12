@@ -12,5 +12,5 @@ Please use the following instructions to install on [Windows](https://github.com
 
 To learn more about how to use the software go to the [Acquisition Software](https://github.com/ninscope/Software/wiki/Acquisition-Software) page.
 
-To learn more about how data is logged go to the [Data logging](https://github.com/ninscope/Software/wiki/Data-logging) page.
+To learn more about how data is logged go to the [Info about data logging](https://github.com/ninscope/Software/wiki/info-about-data-logging) page.
 
