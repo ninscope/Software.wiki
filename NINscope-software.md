@@ -9,7 +9,7 @@ To learn more about how to use the software go to the [Acquisition Software](htt
 
 To learn more about how data is logged go to the [Info about data logging](https://github.com/ninscope/Software/wiki/info-about-data-logging) page.
 
-# Acquisition Software
+## Acquisition Software
 
 ### Start software and connect a NINscope 
 
@@ -50,7 +50,7 @@ Below an example of a recording in which 2 NINscopes were mounted, the accelerom
 
 [![NINscope control software panning](https://img.youtube.com/vi/vYXVKK3ltAo/0.jpg)](https://www.youtube.com/watch?v=vYXVKK3ltAo)
 
-# Data logging
+## Data logging
 
 ### :floppy_disk: Data folder structure and data logs 
 
