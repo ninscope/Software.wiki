@@ -2,8 +2,9 @@
  [Firmware](https://github.com/ninscope/Firmware/wiki/NINscope-firmware) -
 [Software](https://github.com/ninscope/Software/wiki/NINscope-Software) 
 
-Go to:  <a href='#acquisition-software'>Acquisition software</a>.
-Go to: <a href='#data-loggin'>Data logging</a>.<p>
+Go to: <a href='#acquisition-software'>Acquisition software</a>.<p>
+Go to: <a href='#data-logging'>Data logging</a>.
+
 ## Installation
 ### Linux
 1. Download Processing from the website https://processing.org/download/.
@@ -101,6 +102,9 @@ If you use **Windows 10** start below:
 ***
 
 
+Go to: <a href='#data-logging'>Data logging</a>.<p>
+Go to: <a href='#installation'>Installation</a>.
+
 ## Acquisition Software
 
 ### Start software and connect a NINscope 
@@ -141,6 +145,9 @@ In the main window there is a 'Detect' button. This button serves to determine w
 Below an example of a recording in which 2 NINscopes were mounted, the accelerometer was switched on and the webcam connected.
 
 [![NINscope control software panning](https://img.youtube.com/vi/vYXVKK3ltAo/0.jpg)](https://www.youtube.com/watch?v=vYXVKK3ltAo)
+
+Go to: <a href='#acquisition-software'>Acquisition software</a>.<p>
+Go to: <a href='#installation'>Installation</a>.
 
 ## Data logging
 
