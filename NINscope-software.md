@@ -2,7 +2,6 @@
  [Firmware](https://github.com/ninscope/Firmware/wiki/NINscope-firmware) -
 [Software](https://github.com/ninscope/Software/wiki/NINscope-Software) 
 
-The files in the Software repository is a Processing sketch.
 
 Please use the following instructions to install on [Windows](https://github.com/ninscope/Software/wiki/Software-installation#windows), [Linux](https://github.com/ninscope/Software/wiki/Software-installation#linux) and [Mac](https://github.com/ninscope/Software/wiki/Software-installation#mac).
 
