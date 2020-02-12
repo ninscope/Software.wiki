@@ -2,8 +2,6 @@
  [Firmware](https://github.com/ninscope/Firmware/wiki/NINscope-firmware) -
 [Software](https://github.com/ninscope/Software/wiki/NINscope-Software) 
 
-
-
 ## Installation
 
 <a href='#acquisition-software'>Acquisition software</a> - <a href='#data-logging'>Data logging</a>
@@ -104,10 +102,9 @@ If you use **Windows 10** start below:
 ***
 
 
-Go to: <a href='#data-logging'>Data logging</a>.<p>
-Go to: <a href='#installation'>Installation</a>.
-
 ## Acquisition Software
+
+<a href='#data-logging'>Data logging</a> - <a href='#installation'>Installation</a>
 
 ### Start software and connect a NINscope 
 
@@ -148,10 +145,9 @@ Below an example of a recording in which 2 NINscopes were mounted, the accelerom
 
 [![NINscope control software panning](https://img.youtube.com/vi/vYXVKK3ltAo/0.jpg)](https://www.youtube.com/watch?v=vYXVKK3ltAo)
 
-Go to: <a href='#acquisition-software'>Acquisition software</a>.<p>
-Go to: <a href='#installation'>Installation</a>.
-
 ## Data logging
+
+<a href='#acquisition-software'>Acquisition software</a> - <a href='#installation'>Installation</a>
 
 ### :floppy_disk: Data folder structure and data logs 
 
