@@ -28,6 +28,8 @@ _sudo chown \<username\> /dev/ttyUSB0_
 ### Mac
 <a href='#Linux'>Linux</a> - <a href='#Windows'>Windows</a>
 
+Big Sur has introducewd security measures to block third party apps and libraries that are needed to run the acquisition software. We are currently looking into a way to allow access to the required gstreamer libraries, but for now the latest version of MacOs is not supported.
+
 Note that cameras have to be selected from a numbered list instead of by name as in Linux or under Windows since all video devices (including internal webcams) are detected as an enumerated list.
 
 1. Download Processing from the website https://processing.org/download/.
