@@ -11,7 +11,7 @@
 
 1. Download Processing from the website https://processing.org/download/.
 2. Install the G4P library. (Processing Menu: Sketch > Import Library... > Add Library...)
-3. Download the video library for NINscope https://scope.nin.knaw.nl/video.zip.
+3. Download the video library for NINscope [here](https://scope.nin.knaw.nl/video.zip) or alternatively [here](https://drive.google.com/file/d/11Rwdld-IelAnQXPO8iCI7zgzvHk3frp2/view?usp=sharing).
 4. Extract this to the processing libraries folder. (Location: /home/\<username\>/sketchbook/libraries)
 5. Connect the DAQ to your computer using the USB cable.
 6. Run the following command to load the driver for the serial port:
@@ -33,7 +33,7 @@ Big Sur has introduced security measures to block third party apps and libraries
 Note that cameras have to be selected from a numbered list instead of by name as in Linux or under Windows since all video devices (including internal webcams) are detected as an enumerated list.
 
 1. Download Processing from the website https://processing.org/download/.
-2. Download the video library for NINscope https://scope.nin.knaw.nl/video.zip.
+2. Download the video library for NINscope [here](https://scope.nin.knaw.nl/video.zip) or alternatively [here](https://drive.google.com/file/d/11Rwdld-IelAnQXPO8iCI7zgzvHk3frp2/view?usp=sharing).
 3. Extract this to the Processing library folder. This folder will be generated after running Processing once.
  ( Location: /Users/\<username>\/Documents/Processing/libraries )
 4. Restart Processing.
@@ -94,7 +94,7 @@ Once driver installation is complete on Windows 7 proceed with the following ste
 If you use **Windows 10** start below:
 
 15. Download Processing from the website https://processing.org/download/ and install.
-16. Download the video library for NINscope https://scope.nin.knaw.nl/video.zip.
+16. Download the video library for NINscope [here](https://scope.nin.knaw.nl/video.zip) or alternatively [here](https://drive.google.com/file/d/11Rwdld-IelAnQXPO8iCI7zgzvHk3frp2/view?usp=sharing).
 17. Extract this to the Processing library folder. Note that a Video folder will be generated in the Processing folder located in 'My Documents' the first time Processing is run. *This folder needs to be overwritten with the downloaded Video library folder.*
 18. Restart Processing.
 19. Install the G4P library. (Processing Menu: Sketch > Import Library... > Add Library...)
