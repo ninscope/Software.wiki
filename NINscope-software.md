@@ -50,43 +50,43 @@ Note that cameras have to be selected from a numbered list instead of by name as
 3. A USB device with the name NINscope will appear in the tree under "Other devices". 
 4. Right click NINscope and select "Update Driver Software...". 
 
-![](https://scope.nin.knaw.nl/wp-content/uploads/2019/07/UpdateDriverNINscope.png)
+![](images/UpdateDriverNINscope.png)
 
 5. Select "Browse my computer for driver software" in the next window.
 
-![](https://scope.nin.knaw.nl/wp-content/uploads/2019/07/BrowseForDrivers.png)
+![](images/BrowseForDrivers.png)
 
 6. Then select "Let me pick from a......". 
 
-![](https://scope.nin.knaw.nl/wp-content/uploads/2019/07/LetmePick.png)
+![](images/LetmePick.png)
 
 7. Select "Show All Devices" and click on the "Next" button. 
 
-![](https://scope.nin.knaw.nl/wp-content/uploads/2019/07/ShowAll.png)
+![](images/ShowAll.png)
 
 8. Click on "Have Disk..". Browse to the folder containing the driver files. You can download these here: https://github.com/ninscope/Software/blob/master/WinDriver.zip and extract them to a local folder.
 
-![](https://scope.nin.knaw.nl/wp-content/uploads/2019/07/HaveDisk.png)
+![](images/HaveDisk.png)
 
 9. Select the "CypressSerial.inf" file and select "USB to UART Adapter". Click Next.
 
-![](https://scope.nin.knaw.nl/wp-content/uploads/2019/07/LocateFile.png)
+![](images/LocateFile.png)
 
 10. Click Yes to install even if Windows is not recommending it. 
 
-![](https://scope.nin.knaw.nl/wp-content/uploads/2019/07/NotRecommended.png)
+![](images/NotRecommended.png)
 
 11. A second Device will appear in the tree under "Other devices" named "Virtual Serial Port Device 00". 
 
-![](https://scope.nin.knaw.nl/wp-content/uploads/2019/07/VirtualDevice00.png)
+![](images/VirtualDevice00.png)
 
 12. This time install the driver the same but don't select "USB to UART Adapter" but "USB Serial Port". 
 
-![](https://scope.nin.knaw.nl/wp-content/uploads/2019/07/USB-Serial-Port.png)
+![](images/USB-Serial-Port.png)
 
 13. A new device will appear under "Ports" with the name "USB Serial Port (COM##). 
 
-![](https://scope.nin.knaw.nl/wp-content/uploads/2019/07/USBSerialPort.png)
+![](images/USBSerialPort.png)
 
 14. Remember the COM port # because you have to select it in the drop down menu of the application.
 
@@ -160,4 +160,4 @@ Below an example of a recording in which 2 NINscopes were mounted, the accelerom
 
 When one starts data acquisition, a root folder is created with the current date. In this root folder, a subfolder is created for every subsequent acquisition. The name of the subfolder is Rec_hh_mm_ss (where hh: hours, mm: minutes, ss: seconds). Inside this subfolder, for each connected scope another subfolder is created (listed as Scope1, or Scope2, or Behaviour (the USB webcam data)). The scope folder contains 8-bit grayscale numbered tiffs with minimal headers. The file LogData.csv is also stored and contains 6 columns (frame #, sample # collected from accelerometer, x acceleration, y acceleration, z acceleration, presence (1) or absence (0) of optogenetic stimulation). There is also a TimeStamp.csv file that contains 3 columns (name of device, frame #, timestamp (ms)). Finally, a Notes.txt file exists to which comments can be appended during acquisition. An additional file with settings can be saved from within the NINscope acquisition software to load previously used settings. Snapshots will be saved in a dedicated 'Snapshots' folder.
 
-![](http://scope.nin.knaw.nl/wp-content/uploads/2020/02/FileStruct.png)
+![](images/FileStruct.png)
