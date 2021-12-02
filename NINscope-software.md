@@ -6,7 +6,7 @@
 
 ### Supported versions of Processing
 
-We recommend using Processing version 3.5.4, which has been tested with NINscope. We have reports from users that encounter errors after installation of Processing 4. 	[Mac OS X](https://github.com/processing/processing/releases/download/processing-0270-3.5.4/processing-3.5.4-macosx.zip) [Linux](https://github.com/processing/processing/releases/download/processing-0270-3.5.4/processing-3.5.4-linux64.tgz) 64-bit [Windows 64-bit](https://github.com/processing/processing/releases/download/processing-0270-3.5.4/processing-3.5.4-windows64.zip) [Windows 32-bit](https://github.com/processing/processing/releases/download/processing-0270-3.5.4/processing-3.5.4-windows32.zip)
+We recommend using Processing version 3.5.4, which has been tested with NINscope. We have reports from users that encounter errors after installation of Processing 4. 	[Mac OS X](https://github.com/processing/processing/releases/download/processing-0270-3.5.4/processing-3.5.4-macosx.zip) [Linux 64-bit](https://github.com/processing/processing/releases/download/processing-0270-3.5.4/processing-3.5.4-linux64.tgz)  [Windows 64-bit](https://github.com/processing/processing/releases/download/processing-0270-3.5.4/processing-3.5.4-windows64.zip) [Windows 32-bit](https://github.com/processing/processing/releases/download/processing-0270-3.5.4/processing-3.5.4-windows32.zip)
 
 
 
