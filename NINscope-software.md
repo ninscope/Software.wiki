@@ -4,6 +4,12 @@
 
 ## Installation
 
+### Supported versions of Processing
+
+We recommend using Processing 3.5.4, which has been tested with NINscope. We have reports from users that encounter errors after installation of Processing 4.
+
+
+
 <a href='#acquisition-software'>Acquisition software</a> - <a href='#data-logging'>Data logging</a><p>
 
 ### Linux
